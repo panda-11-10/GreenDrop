@@ -11,13 +11,19 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
+
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
         mavenCentral()
+        maven {
+            url 'https://raw.githubusercontent.com/quickbirdstudios/opencv-android-releases/master/maven/'
+        }
     }
 }
 
 rootProject.name = "GreenDrop"
 include ':app'
+
+include ':sdk'
