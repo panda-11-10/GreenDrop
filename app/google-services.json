@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "865955559574",
+    "project_id": "greendrop-a0bbe",
+    "storage_bucket": "greendrop-a0bbe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865955559574:android:4a65d3a90e91d1953e2ab7",
+        "android_client_info": {
+          "package_name": "com.example.greendrop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "865955559574-oi7mk2tob7jtiggg6vu3tp406l06vrra.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcijGuiwaLvERFj02a6wm98oUjo0dOSLU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "865955559574-oi7mk2tob7jtiggg6vu3tp406l06vrra.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
