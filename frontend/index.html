@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GreenDrop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>GreenDrop</h1>
+    <div id="auth">
+      <h2>Login</h2>
+      <input id="login-email" type="email" placeholder="Email">
+      <input id="login-password" type="password" placeholder="Password">
+      <button id="login-btn">Login</button>
+      <p>
+        <small>No account? Register below.</small>
+      </p>
+      <h2>Register</h2>
+      <input id="reg-name" type="text" placeholder="Display name (optional)">
+      <input id="reg-email" type="email" placeholder="Email">
+      <input id="reg-password" type="password" placeholder="Password">
+      <button id="register-btn">Register</button>
+      <div id="auth-msg" class="msg"></div>
+    </div>
+
+    <div id="app" class="hidden">
+      <div class="topbar">
+        <div>
+          <strong id="user-name"></strong>
+        </div>
+        <div>
+          Balance: <strong id="balance">0</strong> pts
+          <button id="logout-btn" class="secondary">Logout</button>
+        </div>
+      </div>
+
+      <section>
+        <h2>Scan / Upload</h2>
+        <input type="file" id="file-input" accept="image/*">
+        <button id="upload-btn">Upload</button>
+        <div id="scan-result" class="msg"></div>
+      </section>
+
+      <section>
+        <h2>Redeem</h2>
+        <input type="number" id="redeem-points" placeholder="Points" min="1">
+        <button id="redeem-btn">Redeem</button>
+        <div id="redeem-result" class="msg"></div>
+      </section>
+
+      <section>
+        <h2>Leaderboard</h2>
+        <table id="leaderboard">
+          <thead>
+          <tr><th>#</th><th>Name</th><th>Email</th><th>Points</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
