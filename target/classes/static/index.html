@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenDrop</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>GreenDrop</h1>
+
+    <section id="auth-section">
+      <h2>Login / Register</h2>
+      <input id="email" type="email" placeholder="Email" />
+      <input id="password" type="password" placeholder="Password" />
+      <div class="row">
+        <button id="btn-register">Register</button>
+        <button id="btn-login">Login</button>
+        <button id="btn-logout">Logout</button>
+      </div>
+      <div id="auth-msg" class="msg"></div>
+    </section>
+
+    <section id="wallet-section" class="hidden">
+      <h2>Wallet</h2>
+      <div>Current Points: <span id="points">0</span></div>
+      <div class="row">
+        <input id="redeem-amount" type="number" placeholder="Redeem amount" />
+        <button id="btn-redeem">Redeem</button>
+      </div>
+      <div id="wallet-msg" class="msg"></div>
+    </section>
+
+    <section id="scan-section" class="hidden">
+      <h2>Scan / Upload Bottle Image</h2>
+      <input id="file" type="file" accept="image/*" />
+      <button id="btn-upload">Upload</button>
+      <div id="scan-result" class="msg"></div>
+    </section>
+
+    <section id="leaderboard-section">
+      <h2>Leaderboard</h2>
+      <table id="leaderboard">
+        <thead>
+          <tr><th>Email</th><th>Points</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="/main.js"></script>
+</body>
+</html>
